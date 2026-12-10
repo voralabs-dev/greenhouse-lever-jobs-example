@@ -1,0 +1,4 @@
+# One board per line. A career page URL or a token. Lines starting with # are ignored.
+https://job-boards.greenhouse.io/discord
+https://jobs.lever.co/wealthfront
+lever:spotify
